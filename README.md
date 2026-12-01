@@ -9,15 +9,14 @@ Je conçois, sécurise et automatise des infrastructures modernes en documentant
 
 ## 🎯 Objectif professionnel
 Rejoindre une équipe **DevOps / Cloud / SRE** en tant qu'ingénieur.  
-🛡️ **Certification en préparation :** Microsoft Certified: Azure Security Engineer Associate (**AZ-500**).
+🛡️ **Certification en préparation :** AWS Certified: AWS SAA.
 
 ---
 
 ## 📍 En ce moment (Nov. 2026 – Mars 2027)
 * 🚀 **Formation intensive « Devenir Ingénieur DevOps » :** Architecture conteneurisée, reverse proxy, pipelines CI/CD, administration Linux et Cloud (AWS / Azure).
-* 🔐 **Parcours TryHackMe :** *Cyber Security 101* & durcissement (hardening) de serveurs Linux et de conteneurs.
 * ✍️ **Partage de connaissances :** Publication hebdomadaire de retours d'expérience techniques et d'architectures sur [LinkedIn](https://www.linkedin.com/in/mounpainsaid/).
-* 🎥 **Chaîne YouTube :** *[À compléter avec votre lien]*
+
 
 ---
 
